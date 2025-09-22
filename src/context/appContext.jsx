@@ -65,7 +65,7 @@ const initialState = {
   sortOptions: ["latest", "oldest", "a-z", "z-a"],
 };
 
-const BASE_URL = "https://jopify-api.onrender.com/api/v1";
+const BASE_URL = "https://jobify-api-production.up.railway.app";
 
 const AppContext = React.createContext();
 
